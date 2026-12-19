@@ -22,9 +22,9 @@
     "url": "https://simpleisit.tistory.com",
     "icon": "https://icons.duckduckgo.com/ip3/simpleisit.tistory.com.ico",
     "slug": "currenjin-s-blog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.54%",
-    "uptimeDay": "86.58%",
+    "uptimeDay": "86.57%",
     "uptimeWeek": "94.37%",
     "uptimeMonth": "97.17%",
     "uptimeYear": "99.76%",
@@ -38,7 +38,8 @@
       "2026-11-22": 176,
       "2026-11-21": 3,
       "2026-12-17": 374,
-      "2026-12-18": 193
+      "2026-12-18": 193,
+      "2026-12-19": 0
     }
   }
 ]
