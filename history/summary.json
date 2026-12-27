@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 142,
-    "timeDay": 284,
+    "timeDay": 212,
     "timeWeek": 220,
     "timeMonth": 186,
     "timeYear": 147,
@@ -24,12 +24,12 @@
     "slug": "currenjin-s-blog",
     "status": "down",
     "uptime": "99.39%",
-    "uptimeDay": "83.89%",
-    "uptimeWeek": "66.86%",
-    "uptimeMonth": "89.97%",
-    "uptimeYear": "99.04%",
+    "uptimeDay": "74.00%",
+    "uptimeWeek": "65.45%",
+    "uptimeMonth": "89.65%",
+    "uptimeYear": "99.01%",
     "time": 1705,
-    "timeDay": 1487,
+    "timeDay": 1180,
     "timeWeek": 1736,
     "timeMonth": 1746,
     "timeYear": 1702,
@@ -47,7 +47,7 @@
       "2026-12-24": 502,
       "2026-12-25": 151,
       "2026-12-26": 232,
-      "2026-12-27": 0
+      "2026-12-27": 142
     }
   }
 ]
