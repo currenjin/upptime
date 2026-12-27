@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 142,
-    "timeDay": 355,
-    "timeWeek": 202,
-    "timeMonth": 185,
+    "timeDay": 284,
+    "timeWeek": 220,
+    "timeMonth": 186,
     "timeYear": 147,
     "dailyMinutesDown": {}
   },
@@ -22,13 +22,13 @@
     "url": "https://simpleisit.tistory.com",
     "icon": "https://icons.duckduckgo.com/ip3/simpleisit.tistory.com.ico",
     "slug": "currenjin-s-blog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.39%",
     "uptimeDay": "83.89%",
-    "uptimeWeek": "65.52%",
+    "uptimeWeek": "66.86%",
     "uptimeMonth": "89.97%",
     "uptimeYear": "99.04%",
-    "time": 1706,
+    "time": 1705,
     "timeDay": 1487,
     "timeWeek": 1736,
     "timeMonth": 1746,
@@ -46,7 +46,8 @@
       "2026-12-23": 301,
       "2026-12-24": 502,
       "2026-12-25": 151,
-      "2026-12-26": 232
+      "2026-12-26": 232,
+      "2026-12-27": 0
     }
   }
 ]
